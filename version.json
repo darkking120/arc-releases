@@ -1,10 +1,9 @@
 {
-  "version": "3.1.1",
+  "version": "3.1.12",
   "changelog": [
-    "Galileo TRNE: auto-detects the TRN1 layout (prefilled or blank paid fields) and fills only the dotted fields",
-    "Galileo TRNE Layout 2: TAB x3 after Cash Amt Used to reach Total Tax Amount Paid",
-    "Galileo TRNTAX: dots are filled from the Refund Taxes table in Layout 2",
-    "Galileo TRNTAX: screens with empty lines now parse correctly",
-    "Slower typing speed on the TRNE first page"
+New: USD is now in the currency menu next to PKR and CAD.
+Changed: CAD and USD show two decimals everywhere (summary, tax tables, tax list, ticket preview, total check). PKR still shows whole units.
+New: pasting a ticket reads the currency from its TOTAL line and switches the app to it.
+New: Amadeus and Galileo automation asks "Continue anyway?" (default No) when any amount has cents, because the commands use whole units.
   ]
 }
