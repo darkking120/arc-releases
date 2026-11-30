@@ -6,20 +6,21 @@ Built by **Raza A. Butt**
 
 ## Features
 
-- **Refund calculator**: fare proration, tax handling and non-refundable tax code filtering
-- **Reissue / Exchange calculator**: dedicated tab for reissue and exchange cases
-- **Galileo automation**: TRNTAX / TRFT / TRNE entry with dot-navigation logic, using `pyautogui` and `win32gui` (no API needed)
-- **Modern dark UI**: "Midnight Indigo" theme built with `customtkinter`
-- **Reports**: export and import of refund reports
+- **Refund calculation:** enter fare and taxes paid and used, plus the cancellation fee, and get the refund per tax and in total.
+- **Paste a ticket:** paste a Galileo ticket and ARC fills in the fare and taxes, including the XT breakdown and exchange tickets.
+- **Total check:** after a paste, ARC compares what it read with the ticket's own totals and warns you if a tax looks missing.
+- **Amadeus automation (TRFT):** reads the TRFT screen and sends the TRFU commands to keep, adjust or remove each tax.
+- **Galileo automation (TRNE / TRNTAX):** reads the Galileo screens and types the refund commands.
+- **Currencies:** PKR (whole units), CAD and USD (with cents).
+- **Reports:** save a refund report as text and import it again later.
+- **Updates:** *Check for Updates* tells you when a newer version is out.
 
-## Tech Stack
+## Using ARC
 
-| Area | Tools |
-|------|-------|
-| Language | Python |
-| Desktop UI | customtkinter |
-| GDS automation | pyautogui, win32gui | 
-| Packaging | PyInstaller |
+1. Choose the currency.
+2. Enter the fare, or use the paste button to read a ticket.
+3. Check the taxes paid and used, and enter the cancellation fee.
+4. Read the refund summary, or open the Amadeus or Galileo automation to send the commands
 
 ## Supported GDS
 
