@@ -1,18 +1,9 @@
 {
-  "version": "3.1.13",
+  "version": "3.1.15",
   "changelog": [
-    "3.1.13: Exchange tickets with PD-prefixed XT taxes (e.g. TG) now read all taxes",
-    "3.1.13: Pasted tickets are also checked against the tax amounts printed on the ticket, so a lost tax is flagged even on exchanges",
-    "3.1.12: USD added to the currency menu next to PKR and CAD",
-    "3.1.12: CAD and USD show two decimals everywhere; PKR stays whole units",
-    "3.1.12: Pasting a ticket switches the app to the currency on its TOTAL line",
-    "3.1.12: Amadeus / Galileo automation asks before running when amounts have cents",
-    "3.1.11: A digit-starting note line after the XT taxes is no longer read as a tax",
-    "3.1.10: XT tax list that wraps after a code ending in a digit (M4) is read correctly",
-    "3.1.9: Amadeus tax matching moved into one tested function (behaviour unchanged)",
-    "3.1.8: Ticket paste warns when fare + taxes do not equal the ticket TOTAL",
-    "3.1.8: Main window title shows the real version number",
-    "3.1.7: Program icon for the main window and all dialogs; exe build package added"
+    "3.1.15: The cents warning before Amadeus / Galileo automation is no longer shown in PKR",
+    "3.1.14: Saved reports record the currency, and importing a report switches the app to it",
+  
   ],
   "download_url": "https://github.com/darkking120/arc-releases/releases/latest"
 }
