@@ -1,8 +1,8 @@
 {
   "version": "3.1.16",
   "changelog": [
-    "3.1.16: Download Update opens the GitHub releases page"
-    "3.1.15: The cents warning before Amadeus / Galileo automation is no longer shown in PKR"
+    "3.1.16: Download Update opens the GitHub releases page",
+    "3.1.15: The cents warning before Amadeus / Galileo automation is no longer shown in PKR",
     "3.1.14: Saved reports record the currency, and importing a report switches the app to it"
   ],
   "download_url": "https://github.com/darkking120/arc-releases/releases/latest"
