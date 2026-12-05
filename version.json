@@ -1,6 +1,10 @@
 {
-  "version": "3.1.16",
+  "version": "3.1.20",
   "changelog": [
+    "3.1.20: Exchange tickets with PD-prefixed taxes read the right amount when a line breaks right after PD2 (BA)",
+    "3.1.19: IT tickets whose tax list breaks in the middle of a code or amount now read every tax",
+    "3.1.18: Amadeus IT tickets: the BSR rate is no longer read as the fare, and the TWD/TAX screen is checked against TOTALTAX",
+    "3.1.17: IT fare tickets ask for the basic fare and confirm the total",
     "3.1.16: Download Update opens the GitHub releases page",
     "3.1.15: The cents warning before Amadeus / Galileo automation is no longer shown in PKR",
     "3.1.14: Saved reports record the currency, and importing a report switches the app to it"
