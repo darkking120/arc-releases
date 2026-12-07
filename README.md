@@ -35,15 +35,6 @@ Keep the GDS window open and in front while the automation runs. Move the mouse 
 
 The command automation works in whole units. In CAD and USD, if an amount has cents, ARC asks before it continues.
 
-## Building the exe yourself
-
-You need Windows and Python (with "Add to PATH" ticked).
-
-1. Put `ARC_Pro.py`, `arc_logo.png`, `arc_icon.ico` and `build_exe.bat` in one folder.
-2. Double-click `build_exe.bat`.
-3. Your program is at `dist\ARC_Pro.exe`.
-
-To run the built-in tests: `python ARC_Pro.py --selfcheck`
 
 ## Update check
 
