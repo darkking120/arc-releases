@@ -2,7 +2,7 @@
 
 **Where refunds get faster.**
 
-ARC Pro is a Windows desktop app that calculates airline ticket refunds and types the refund commands into your GDS for you. It was built by **Raza A. Butt** for Matchless Aviation Services (MAS), Lahore.
+ARC Pro is a Windows desktop app that calculates airline ticket refunds and types the refund commands into your GDS for you. It was built by **Raza A. Butt** 
 
 **Current version: 3.1.24**
 
