@@ -1,6 +1,10 @@
 {
-  "version": "3.1.20",
+  "version": "3.1.24",
   "changelog": [
+    "3.1.24: IT tickets whose fare line has the currency stuck to IT (USDIT, PKRIT) are recognised, so the basic fare is asked",
+    "3.1.23: On an IT ticket the app always asks for and confirms the basic fare, even if the ticket prints an EQUIV figure",
+    "3.1.22: Tax lists that wrap in the middle of a code, an amount or a PD prefix are read correctly",
+    "3.1.21: After pasting an Amadeus ticket with no taxes, a reminder to paste the TWD/TAX screen",
     "3.1.20: Exchange tickets with PD-prefixed taxes read the right amount when a line breaks right after PD2 (BA)",
     "3.1.19: IT tickets whose tax list breaks in the middle of a code or amount now read every tax",
     "3.1.18: Amadeus IT tickets: the BSR rate is no longer read as the fare, and the TWD/TAX screen is checked against TOTALTAX",
