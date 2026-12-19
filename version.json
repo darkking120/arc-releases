@@ -1,6 +1,7 @@
 {
-  "version": "3.1.24",
+  "version": "3.1.25",
   "changelog": [
+    "3.1.25: The Tax Paid, Tax Used and Refund Taxes headers show how many taxes are in each table",
     "3.1.24: IT tickets whose fare line has the currency stuck to IT (USDIT, PKRIT) are recognised, so the basic fare is asked",
     "3.1.23: On an IT ticket the app always asks for and confirms the basic fare, even if the ticket prints an EQUIV figure",
     "3.1.22: Tax lists that wrap in the middle of a code, an amount or a PD prefix are read correctly",
